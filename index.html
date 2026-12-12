@@ -424,6 +424,13 @@ main{padding:12px}
 .tour-nav{display:flex;gap:8px;justify-content:space-between;align-items:center;margin-top:18px}
 .tour-nav .btn-primary{padding:12px 22px}
 @media (min-width:900px){.help{grid-template-columns:1fr 1fr}}
+
+/* RTL text blocks (help + tour) — layout stays LTR */
+.rtl{direction:rtl;text-align:right}
+.rtl ul,.rtl ol{padding-inline-start:22px;padding-inline-end:0}
+.rtl bdi{unicode-bidi:isolate;font-weight:inherit}
+.rtl b{font-weight:800}
+.rtl .tour-nav{flex-direction:row-reverse}
 </style>
 </head>
 <body class="loading">
@@ -630,25 +637,25 @@ main{padding:12px}
     </section>
 
     <!-- HELP -->
-    <section class="view" id="view-help">
-      <div class="help">
+    <section class="view" id="view-help" dir="rtl">
+      <div class="help rtl">
         <div class="help-card">
           <h3>ابدأ في ٣ خطوات</h3>
           <ol>
-            <li><b>اختار الباترن</b> من البانل الشمال (A أو B أو C أو D).</li>
+            <li><b>اختار الباترن</b> من البانل الشمال (<bdi>A</bdi> أو <bdi>B</bdi> أو <bdi>C</bdi> أو <bdi>D</bdi>).</li>
             <li><b>ارسم الدرامز</b>: دوس على خلية في الشانيل راك. نقرة = نوتة، نقرتين = أكسنت (أعلى)، تالتة = إطفاء.</li>
-            <li>دوس زرار التشغيل (المثلث) فوق عشان تسمع، و غيّر السرعة من خانة BPM.</li>
+            <li>دوس زرار التشغيل (المثلث) فوق عشان تسمع، و غيّر السرعة من خانة <bdi>BPM.</bdi></li>
           </ol>
         </div>
 
         <div class="help-card">
           <h3>البيتس (الشانيل راك)</h3>
           <ul>
-            <li><b>CHORDS</b>: اختار درجة الكورد بـ◀ ▶ بعدين دوس على الخطوة. الكورد بيتشال لو دوست عليه تاني.</li>
-            <li><b>KICK / SNARE / HAT / CLAP / PERC / 808</b>: كل سطر تراك. M = كتم، S = سولو.</li>
+            <li><b><bdi>CHORDS</bdi></b>: اختار درجة الكورد بـ◀ ▶ بعدين دوس على الخطوة. الكورد بيتشال لو دوست عليه تاني.</li>
+            <li><b><bdi>KICK</bdi> / <bdi>SNARE</bdi> / <bdi>HAT</bdi> / <bdi>CLAP</bdi> / <bdi>PERC</bdi> / 808</b>: كل سطر تراك. <bdi>M</bdi> = كتم، <bdi>S</bdi> = سولو.</li>
             <li><b>الميلودي</b>: شبكة نوتات على سلم المشروع. نقرة = نوتة، ضغطة طويلة = تغيير الفيلوسيتي (٤ مستويات).</li>
             <li><b>مبدّل البار</b> (1 / 2 / 3 / 4) فوق في الراك: بيوريك ١٦ خطوة بتاعة البار ده بس.</li>
-            <li><b>الإنسبكتور</b> تحت: Level / Pan / Filter / Reverb / Delay / Drive / Crush / Chorus للتراك المختار.</li>
+            <li><b>الإنسبكتور</b> تحت: <bdi>Level</bdi> / <bdi>Pan</bdi> / <bdi>Filter</bdi> / <bdi>Reverb</bdi> / <bdi>Delay</bdi> / <bdi>Drive</bdi> / <bdi>Crush</bdi> / <bdi>Chorus</bdi> للتراك المختار.</li>
           </ul>
         </div>
 
@@ -656,7 +663,7 @@ main{padding:12px}
           <h3>البيانو</h3>
           <ul>
             <li>دوس على الكيبورد تعزف. الصوت تختاره من «الصوت» (بيانو / كيز / بلَك / ساو).</li>
-            <li>Cutoff بيقفل الصوت، Reverb بيوسّعه.</li>
+            <li><bdi>Cutoff</bdi> بيقفل الصوت، <bdi>Reverb</bdi> بيوسّعه.</li>
             <li>بادة الكوردات تحت: كل زرار كورد من سلم المشروع — دوس و اسحب.</li>
           </ul>
         </div>
@@ -667,16 +674,16 @@ main{padding:12px}
             <li>اختار المايك، و شغّل «اسمع نفسك» لو عندك هيدفون (بلاش سبيكر عشان ما يعملش رنين).</li>
             <li>دوس <b>● سجّل</b>: الموجة بتظهر و التيك بيتضاف على التايم لاين في نفس الثانية.</li>
             <li>بعد التسجيل دوس <b>أوتوتيون</b> على التيك: بيصحّح النغمة على مفتاح و سلم المشروع. ممكن ترجّعه للأصل بالزرار نفسه.</li>
-            <li>⤓ بيصدّر التيك لوحده WAV، ✕ بيمسحه.</li>
-            <li>سلسلة الفوكال: High-pass / EQ ٣ باند / Comp / Drive / Reverb / Delay.</li>
+            <li>⤓ بيصدّر التيك لوحده <bdi>WAV</bdi>، ✕ بيمسحه.</li>
+            <li>سلسلة الفوكال: <bdi>High-pass</bdi> / <bdi>EQ</bdi> ٣ باند / <bdi>Comp</bdi> / <bdi>Drive</bdi> / <bdi>Reverb</bdi> / <bdi>Delay.</bdi></li>
           </ul>
         </div>
 
         <div class="help-card">
           <h3>الميكس و الماستر</h3>
           <ul>
-            <li>كل تراك له Level / Pan / Filter / Reverb / Delay / Drive / Crush / Chorus و Mute/Solo.</li>
-            <li>الماستر: Volume، Reverb، Delay، Glue comp، و EQ ٣ باند.</li>
+            <li>كل تراك له <bdi>Level</bdi> / <bdi>Pan</bdi> / <bdi>Filter</bdi> / <bdi>Reverb</bdi> / <bdi>Delay</bdi> / <bdi>Drive</bdi> / <bdi>Crush</bdi> / <bdi>Chorus</bdi> و <bdi>Mute/Solo.</bdi></li>
+            <li>الماستر: <bdi>Volume</bdi>، <bdi>Reverb</bdi>، <bdi>Delay</bdi>، <bdi>Glue comp</bdi>، و <bdi>EQ</bdi> ٣ باند.</li>
             <li>الميتر على اليمين بيوريك مستوى الصوت النهائي.</li>
           </ul>
         </div>
@@ -686,7 +693,7 @@ main{padding:12px}
           <ul>
             <li>«البلاي ليست» في النص: اختار باترن + عدد بارات و دوس «+ سكشن». دوس على أي سكشن عشان تشيله.</li>
             <li>لما يبقى فيه أكتر من سكشن، البلاي بيمشي عليهم بالترتيب و بيلف من الأول.</li>
-            <li><b>WAV</b> = الأغنية كلها ملف واحد. <b>ستيمات</b> = ٩ ملفات، كل تراك لوحده.</li>
+            <li><b><bdi>WAV</bdi></b> = الأغنية كلها ملف واحد. <b>ستيمات</b> = ٩ ملفات، كل تراك لوحده.</li>
             <li><b>حفظ</b> بينزّل ملف المشروع، و بيعمل حفظ تلقائي على الجهاز. <b>فتح</b> بيرجّع ملف مشروع.</li>
             <li>مترونوم و كاونت إن (بار قبل التشغيل) من فوق.</li>
           </ul>
@@ -705,8 +712,8 @@ main{padding:12px}
           <h3>ربط من غير نت خالص</h3>
           <ol>
             <li>وصّل التابلت و التلفون على نفس الواي فاي، أو شغّل هوت سبوت من التلفون و دخل التابلت عليه.</li>
-            <li>على التابلت: <b>ربط</b> ← «تابلت: اربط بكود QR» — هيظهر QR.</li>
-            <li>على التلفون: <b>ربط</b> ← «تلفون: اربط بكود QR» ← امسح الـQR بكاميرا التلفون.</li>
+            <li>على التابلت: <b>ربط</b> ← «تابلت: اربط بكود <bdi>QR</bdi>» — هيظهر <bdi>QR.</bdi></li>
+            <li>على التلفون: <b>ربط</b> ← «تلفون: اربط بكود <bdi>QR</bdi>» ← امسح الـ<bdi>QR</bdi> بكاميرا التلفون.</li>
             <li>التلفون هيطلع كود قصير (٦٤ حرف). اكتبه على التابلت و دوس «اتوصل».</li>
             <li>لو التابلت قال «مفيش عنوان محلي»: اسمح بالمايك على التلفون الأول و جرّب تاني.</li>
           </ol>
@@ -714,12 +721,12 @@ main{padding:12px}
 
         <div class="help-card">
           <h3>أوفلاين</h3>
-          <p>أول ما تفتح اللينك مرة واحدة، الموقع بيتحفظ على الجهاز. بعد كده بيفتح من غير نت: كل الأصوات جوه الملف نفسه. الربط بالنت محتاج نت لحظة الربط بس؛ ربط الـQR شغال من غير نت خالص.</p>
+          <p>أول ما تفتح اللينك مرة واحدة، الموقع بيتحفظ على الجهاز. بعد كده بيفتح من غير نت: كل الأصوات جوه الملف نفسه. الربط بالنت محتاج نت لحظة الربط بس؛ ربط الـ<bdi>QR</bdi> شغال من غير نت خالص.</p>
         </div>
 
         <div class="help-card">
           <h3>اختصارات</h3>
-          <p>Ctrl/Cmd + Z = تراجع · Ctrl/Cmd + Shift + Z أو Ctrl/Cmd + Y = إعادة.</p>
+          <p><bdi>Ctrl/Cmd</bdi> + <bdi>Z</bdi> = تراجع · <bdi>Ctrl/Cmd</bdi> + <bdi>Shift</bdi> + <bdi>Z</bdi> أو <bdi>Ctrl/Cmd</bdi> + <bdi>Y</bdi> = إعادة.</p>
         </div>
       </div>
     </section>
@@ -826,16 +833,15 @@ main{padding:12px}
 </div>
 
 <input type="file" id="fileLoad" accept="application/json" class="hidden">
-
-<div id="tour" class="overlay hidden">
-  <div class="sheet tour-sheet">
+<div id="tour" class="overlay hidden" dir="rtl">
+  <div class="sheet tour-sheet rtl">
     <div class="tour-step" data-step="0">
-      <h2>أهلاً في LEGE STUDIO</h2>
-      <p>استوديو بيتس بيشتغل من التابلت و الموبايل. ٥ حاجات بس و تبقى فاهم كل حاجة.</p>
+      <h2>أهلاً في <bdi>LEGE STUDIO</bdi></h2>
+      <p>استوديو بيتس بيشتغل من التابلت و الموبايل. خمس حاجات بس و تبقى فاهم كل حاجة.</p>
     </div>
     <div class="tour-step hidden" data-step="1">
       <h2>١) الباترن</h2>
-      <p>من البانل الشمال تختار باترن A أو B أو C أو D. كل باترن بيتس لوحده.</p>
+      <p>من البانل الشمال تختار باترن <bdi>A</bdi> أو <bdi>B</bdi> أو <bdi>C</bdi> أو <bdi>D.</bdi> كل باترن بيتس لوحده.</p>
     </div>
     <div class="tour-step hidden" data-step="2">
       <h2>٢) الشانيل راك</h2>
@@ -844,6 +850,22 @@ main{padding:12px}
     <div class="tour-step hidden" data-step="3">
       <h2>٣) البلاي ليست</h2>
       <p>في النص فوق: ضيف سكشنز بالباترن و عدد البارات. البلاي بيمشي عليهم بالترتيب.</p>
+    </div>
+    <div class="tour-step hidden" data-step="4">
+      <h2>٤) الفوكال و الأوتوتيون</h2>
+      <p>تبويب الفوكال: سجّل من المايك، الموجة بتظهر لايف، و بعد التسجيل دوس «أوتوتيون» عشان تتصحّح النغمة.</p>
+    </div>
+    <div class="tour-step hidden" data-step="5">
+      <h2>٥) الربط و التصدير</h2>
+      <p>زرار «ربط» بيوصّل التلفون بالتابلت. «<bdi>WAV</bdi>» بيصدّر الأغنية، و «ستيمات» بيصدّر كل تراك لوحده. و تبويب «شرح» فيه كل التفاصيل.</p>
+    </div>
+    <div class="tour-nav">
+      <button class="mini" id="tourSkip">تخطي</button>
+      <button class="btn-primary" id="tourNext">التالي</button>
+    </div>
+  </div>
+</div>
+هم بالترتيب.</p>
     </div>
     <div class="tour-step hidden" data-step="4">
       <h2>٤) الفوكال و الأوتوتيون</h2>
