@@ -1,5 +1,5 @@
 /* LEGE STUDIO — offline shell + auto-update */
-const BUILD = '21';
+const BUILD = '23';
 const CACHE = 'lege-samples-' + BUILD;
 const SAMPLES = ['./samples-a.js', './samples-b.js', './samples-c.js', './samples-d.js', './jsqr.js'];
 self.addEventListener('install', (e) => {
@@ -25,6 +25,14 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  if (url.hostname === 'gleitz.github.io' && url.pathname.indexOf('acoustic_grand_piano') >= 0) {
+    e.respondWith(caches.match(req).then((hit) => hit || fetch(req).then((res) => {
+      const copy = res.clone();
+      caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => { });
+      return res;
+    }).catch(() => caches.match(req))));
+    return;
+  }
   if (url.origin !== location.origin) return;
   const isSample = SAMPLES.some((s) => url.pathname.endsWith(s.replace('./', '/')));
   if (isSample) {
