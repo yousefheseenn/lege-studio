@@ -1,7 +1,7 @@
 /* LEGE STUDIO offline shell */
-const CACHE = 'lege-studio-v6';
+const CACHE = 'lege-studio-v7';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg',
-  './jsqr.js', './samples-a.js', './samples-b.js', './samples-c.js'];
+  './jsqr.js', './samples-a.js', './samples-b.js', './samples-c.js', './samples-d.js'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
