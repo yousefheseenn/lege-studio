@@ -1,5 +1,5 @@
 /* LEGE STUDIO — offline shell + auto-update */
-const BUILD = '23';
+const BUILD = '24';
 const CACHE = 'lege-samples-' + BUILD;
 const SAMPLES = ['./samples-a.js', './samples-b.js', './samples-c.js', './samples-d.js', './jsqr.js'];
 self.addEventListener('install', (e) => {
